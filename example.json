@@ -1,0 +1,38 @@
+{
+  "type": "proforma",
+  "number": "1405001",
+  "date": "1405/09/16",
+  "currency": "ریال",
+  "vat_percent": 10,
+  "seller": {
+    "name": "شرکت نمونه فروشنده (سهامی خاص)",
+    "kind": "company",
+    "national_id": "10100000001",
+    "economic_code": "411000000001",
+    "registration_number": "100001",
+    "address": "تهران، خیابان نمونه، پلاک ۱",
+    "postal_code": "1111111111",
+    "phone": "02100000000"
+  },
+  "buyer": {
+    "name": "شرکت نمونه خریدار",
+    "kind": "company",
+    "national_id": "10200000002",
+    "economic_code": "422000000002",
+    "registration_number": "200002",
+    "address": "کرج، بلوار نمونه، پلاک ۲",
+    "postal_code": "3131313131"
+  },
+  "items": [
+    { "description": "خدمات مشاوره", "quantity": 2, "unit": "ساعت", "unit_price": 5000000, "discount": 1000000 },
+    { "description": "اشتراک سالانه نرم‌افزار", "quantity": 1, "unit": "عدد", "unit_price": 129000000 }
+  ],
+  "notes": [
+    "شماره شبا: IR000000000000000000000000",
+    "این پیش‌فاکتور تا ۷ روز اعتبار دارد."
+  ],
+  "stamp": "",
+  "signature": "",
+  "signatory": "",
+  "signatory_title": ""
+}
